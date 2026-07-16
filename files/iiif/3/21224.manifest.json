@@ -1,0 +1,161 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/21224/manifest",
+    "type": "Manifest",
+    "label": {
+        "none": [
+            "ALCH00044-00005"
+        ]
+    },
+    "metadata": [
+        {
+            "label": {
+                "none": [
+                    "Title"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00044-00005"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Description"
+                ]
+            },
+            "value": {
+                "none": [
+                    "Sendivogius explained"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Identifier"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00044-00005"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Code"
+                ]
+            },
+            "value": {
+                "none": [
+                    "FDL+Shield"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Page Number"
+                ]
+            },
+            "value": {
+                "none": [
+                    "00005"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Page Sheet"
+                ]
+            },
+            "value": {
+                "none": [
+                    "sheet 5"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Traced"
+                ]
+            },
+            "value": {
+                "none": [
+                    "new"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Notes"
+                ]
+            },
+            "value": {
+                "none": [
+                    "Crowned fleur-de-lis within a shield. The inside of the crown is not visible. The crown contains no lower band at all — rather the five upward prongs all rest on a single line which is curved such that the central prong is the highest. The crown does not touch the shield. The shield has two curlicue-prongs coming out of the top of the shield, extending upwards about 5 mm each. They curl over and point outwards in opposite directions from one another. The fleur-de-lis is inserted into a triple band towards its bottom and extends out below, forming an upside-down and smaller image of the flower. There is no countermark or attendant mark. This is very similar to the watermark in MS. 53. Perhaps the band of the fleur is different (triple here, single there). [See description at Keynes MS. 53 sheet 1, 2, and Revision Feb 2016 at Keynes MS. 21 sheet 5 for description of shield as jagged.]"
+                ]
+            }
+        }
+    ],
+    "requiredStatement": {
+        "label": {
+            "none": [
+                "Attribution"
+            ]
+        },
+        "value": {
+            "none": [
+                "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+            ]
+        }
+    },
+    "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+    "provider": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/",
+            "type": "Agent",
+            "label": {
+                "none": [
+                    "Watermark Images"
+                ]
+            }
+        }
+    ],
+    "viewingDirection": "left-to-right",
+    "seeAlso": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/api/items/21224",
+            "type": "Dataset",
+            "label": {
+                "none": [
+                    "Api rest json-ld"
+                ]
+            },
+            "format": "application/ld+json",
+            "profile": "https://alchemy.sitehost.iu.edu/newtondocs/api-context"
+        }
+    ],
+    "homepage": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/s/nwp/item/21224",
+            "type": "Text",
+            "label": {
+                "none": [
+                    "Resource in site: Newton Project"
+                ]
+            },
+            "format": "text/html",
+            "language": [
+                "none"
+            ]
+        }
+    ]
+}

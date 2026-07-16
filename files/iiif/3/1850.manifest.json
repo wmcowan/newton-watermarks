@@ -1,0 +1,525 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/manifest",
+    "type": "Manifest",
+    "label": {
+        "none": [
+            "ALCH00091-00003"
+        ]
+    },
+    "metadata": [
+        {
+            "label": {
+                "none": [
+                    "Title"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00091-00003"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Description"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00091-00003",
+                    "Operationum ordo"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Identifier"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00091-00003"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Page Number"
+                ]
+            },
+            "value": {
+                "none": [
+                    "00003"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Page Sheet"
+                ]
+            },
+            "value": {
+                "none": [
+                    "sheet  2-7"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Folio Has Image"
+                ]
+            },
+            "value": {
+                "none": [
+                    "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/1850/manifest"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Code"
+                ]
+            },
+            "value": {
+                "none": [
+                    "DAG*"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Traced"
+                ]
+            },
+            "value": {
+                "none": [
+                    "new"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Notes"
+                ]
+            },
+            "value": {
+                "none": [
+                    "Arms of the City of London, like Sheet 2"
+                ]
+            }
+        }
+    ],
+    "requiredStatement": {
+        "label": {
+            "none": [
+                "Attribution"
+            ]
+        },
+        "value": {
+            "none": [
+                "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+            ]
+        }
+    },
+    "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+    "provider": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/",
+            "type": "Agent",
+            "label": {
+                "none": [
+                    "Watermark Images"
+                ]
+            }
+        }
+    ],
+    "thumbnail": [
+        {
+            "id": "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/48d4616ae602d34de2253faee70824b969daaf37.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250403%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250403T150455Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=82e8b65be221f1654c44d2ed784cee4be41c548f328c190ebd27acad2a7cbb67",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 200,
+            "height": 134
+        }
+    ],
+    "viewingDirection": "left-to-right",
+    "seeAlso": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/api/items/1850",
+            "type": "Dataset",
+            "label": {
+                "none": [
+                    "Api rest json-ld"
+                ]
+            },
+            "format": "application/ld+json",
+            "profile": "https://alchemy.sitehost.iu.edu/newtondocs/api-context"
+        }
+    ],
+    "homepage": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/s/nwp/item/1850",
+            "type": "Text",
+            "label": {
+                "none": [
+                    "Resource in site: Newton Project"
+                ]
+            },
+            "format": "text/html",
+            "language": [
+                "none"
+            ]
+        }
+    ],
+    "items": [
+        {
+            "@context": "http://iiif.io/api/presentation/3/context.json",
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p1",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "1"
+                ]
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "none": [
+                            "Image Identifier"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00091-00003-IRT-VIST"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Description"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00091-00003-IRT"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Type"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "IRT"
+                        ]
+                    }
+                }
+            ],
+            "requiredStatement": {
+                "label": {
+                    "none": [
+                        "Attribution"
+                    ]
+                },
+                "value": {
+                    "none": [
+                        "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+                    ]
+                }
+            },
+            "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+            "thumbnail": [
+                {
+                    "id": "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/ac7219563a8c6592b83437a0c31fefebe9db87c2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250403%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250403T150455Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=00bbc5d59a459c7ca096fb8814802e5a434cfa8cf04c7af6d6ded6283fe026e0",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "width": 200,
+                    "height": 134
+                }
+            ],
+            "height": 4016,
+            "width": 6016,
+            "items": [
+                {
+                    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/annotation-page/2002",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/annotation/2002",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/2002/full/800,534/0/default.jpg",
+                                "type": "Image",
+                                "format": "image/jpeg",
+                                "service": [
+                                    {
+                                        "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/2002",
+                                        "type": "ImageService3",
+                                        "profile": "level2"
+                                    }
+                                ],
+                                "height": 4016,
+                                "width": 6016
+                            },
+                            "target": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p1",
+                            "label": {
+                                "none": [
+                                    "[Untitled]"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "@context": "http://iiif.io/api/presentation/3/context.json",
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p2",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "2"
+                ]
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "none": [
+                            "Image Identifier"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00091-00003-VISR-VIST"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Description"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00091-00003-VISR"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Type"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "VISR"
+                        ]
+                    }
+                }
+            ],
+            "requiredStatement": {
+                "label": {
+                    "none": [
+                        "Attribution"
+                    ]
+                },
+                "value": {
+                    "none": [
+                        "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+                    ]
+                }
+            },
+            "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+            "thumbnail": [
+                {
+                    "id": "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/9bf6b65c7ec0a6b402b3380f26187d64d6dc06b9.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250403%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250403T150455Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=3c599a1c3c992c65a78455516860fc183766779e11439f46cecc425cba2bdcee",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "width": 200,
+                    "height": 134
+                }
+            ],
+            "height": 4016,
+            "width": 6016,
+            "items": [
+                {
+                    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/annotation-page/2003",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/annotation/2003",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/2003/full/800,534/0/default.jpg",
+                                "type": "Image",
+                                "format": "image/jpeg",
+                                "service": [
+                                    {
+                                        "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/2003",
+                                        "type": "ImageService3",
+                                        "profile": "level2"
+                                    }
+                                ],
+                                "height": 4016,
+                                "width": 6016
+                            },
+                            "target": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p2",
+                            "label": {
+                                "none": [
+                                    "[Untitled]"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "@context": "http://iiif.io/api/presentation/3/context.json",
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p3",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "3"
+                ]
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "none": [
+                            "Image Identifier"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00091-00003-VIST"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Description"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00091-00003-VIST"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Type"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "VIST"
+                        ]
+                    }
+                }
+            ],
+            "requiredStatement": {
+                "label": {
+                    "none": [
+                        "Attribution"
+                    ]
+                },
+                "value": {
+                    "none": [
+                        "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+                    ]
+                }
+            },
+            "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+            "thumbnail": [
+                {
+                    "id": "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/48d4616ae602d34de2253faee70824b969daaf37.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250403%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250403T150456Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=7926bd000c598e00d35433188a8e042503e381d5836ef006312058de6a34a2db",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "width": 200,
+                    "height": 134
+                }
+            ],
+            "height": 4016,
+            "width": 6016,
+            "items": [
+                {
+                    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/annotation-page/2004",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/annotation/2004",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/2004/full/800,534/0/default.jpg",
+                                "type": "Image",
+                                "format": "image/jpeg",
+                                "service": [
+                                    {
+                                        "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/2004",
+                                        "type": "ImageService3",
+                                        "profile": "level2"
+                                    }
+                                ],
+                                "height": 4016,
+                                "width": 6016
+                            },
+                            "target": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p3",
+                            "label": {
+                                "none": [
+                                    "[Untitled]"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "structures": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/range/rstructure1",
+            "type": "Range",
+            "label": {
+                "none": [
+                    "Content"
+                ]
+            },
+            "items": [
+                {
+                    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p1",
+                    "type": "Canvas"
+                },
+                {
+                    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p2",
+                    "type": "Canvas"
+                },
+                {
+                    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/1850/canvas/p3",
+                    "type": "Canvas"
+                }
+            ]
+        }
+    ]
+}

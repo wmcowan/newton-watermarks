@@ -1,0 +1,125 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/21544/manifest",
+    "type": "Manifest",
+    "label": {
+        "none": [
+            "[Untitled]"
+        ]
+    },
+    "metadata": [
+        {
+            "label": {
+                "none": [
+                    "Identifier"
+                ]
+            },
+            "value": {
+                "none": [
+                    "3-250"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Title"
+                ]
+            },
+            "value": {
+                "none": [
+                    "VAD9193-3-250"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Description"
+                ]
+            },
+            "value": {
+                "none": [
+                    "VAD9193-3-250.jpg"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Code"
+                ]
+            },
+            "value": {
+                "none": [
+                    "[horn+HG] left and [MC] right. B {#3-226}"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Notes"
+                ]
+            },
+            "value": {
+                "none": [
+                    "Chains added later. No! chains are &#039;invisible&#039;!<br />\nA [circled]<br />\nDoing over w/counter[??] mark<br />\nDONE OVER<br />\nO1, 192<br />\nfilled in a few lines w/194<br />\n[[Struck out: very ]] slightly diff<br />\n3982 #5 from N-&gt;Halley Dft<br />\n[[Struck out: &amp; letter ]] 17 Oct.1695<br />\n3982 #4 letter seem to fit perfectly<br />\n3974 #9 &quot;Gemmarius pretia&quot; ff 34-5<br />\nFits 3970 194/5<br />\n198, 210/11<br />\nFits 3966, 7 &quot;On motion of Apogee [above line:] CMark[??]<br />\nf.42, 47 (n cm), 49<br />\nnot 45<br />\n3965, 334/3<br />\nThe Theory of the Moon ca. 1695<br />\nFits [[Struck out: On Man ]] 3966.10, f.76<br />\nDoesn&#039;t fit 77-8 &quot;On parallax of moon&quot;<br />\nDoesn&#039;t quite fit 3965, f.170/1 On Comets<br />\n13 Sept. 1695 &quot;Constructio orbis&quot;"
+                ]
+            }
+        }
+    ],
+    "requiredStatement": {
+        "label": {
+            "none": [
+                "Attribution"
+            ]
+        },
+        "value": {
+            "none": [
+                "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+            ]
+        }
+    },
+    "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+    "provider": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/",
+            "type": "Agent",
+            "label": {
+                "none": [
+                    "Watermark Images"
+                ]
+            }
+        }
+    ],
+    "viewingDirection": "left-to-right",
+    "seeAlso": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/api/items/21544",
+            "type": "Dataset",
+            "label": {
+                "none": [
+                    "Api rest json-ld"
+                ]
+            },
+            "format": "application/ld+json",
+            "profile": "https://alchemy.sitehost.iu.edu/newtondocs/api-context"
+        }
+    ],
+    "homepage": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/s/nwp/item/21544",
+            "type": "Text",
+            "label": {
+                "none": [
+                    "Resource in site: Newton Project"
+                ]
+            },
+            "format": "text/html",
+            "language": [
+                "none"
+            ]
+        }
+    ]
+}

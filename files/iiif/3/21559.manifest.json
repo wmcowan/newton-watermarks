@@ -1,0 +1,125 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/21559/manifest",
+    "type": "Manifest",
+    "label": {
+        "none": [
+            "[Untitled]"
+        ]
+    },
+    "metadata": [
+        {
+            "label": {
+                "none": [
+                    "Identifier"
+                ]
+            },
+            "value": {
+                "none": [
+                    "3-267"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Title"
+                ]
+            },
+            "value": {
+                "none": [
+                    "VAD9193-3-267"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Description"
+                ]
+            },
+            "value": {
+                "none": [
+                    "VAD9193-3-267.jpg"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Code"
+                ]
+            },
+            "value": {
+                "none": [
+                    "[FDL] {#3-243}"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Notes"
+                ]
+            },
+            "value": {
+                "none": [
+                    "_Should be HD_<br />\nchains added later<br />\nB<br />\n[*] 3973 #9, f.30/1.<br />\nApril 1695<br />\n[next three lines all circled:]<br />\n[*] same as 3970, 365/6<br />\nO1 Dft<br />\nFDL/HD [end circling]<br />\n[remark follows to left of circled text with arrows to both * :]<br />\nshould be because of HD on 29 which once belonged to it<br />\n&amp; N-&gt;Gregory[??], Nov 1691<br />\n3980.11<br />\nFits 3963, 179/80<br />\n(DTW 1693)  [[Struck out: + ]] HD"
+                ]
+            }
+        }
+    ],
+    "requiredStatement": {
+        "label": {
+            "none": [
+                "Attribution"
+            ]
+        },
+        "value": {
+            "none": [
+                "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+            ]
+        }
+    },
+    "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+    "provider": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/",
+            "type": "Agent",
+            "label": {
+                "none": [
+                    "Watermark Images"
+                ]
+            }
+        }
+    ],
+    "viewingDirection": "left-to-right",
+    "seeAlso": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/api/items/21559",
+            "type": "Dataset",
+            "label": {
+                "none": [
+                    "Api rest json-ld"
+                ]
+            },
+            "format": "application/ld+json",
+            "profile": "https://alchemy.sitehost.iu.edu/newtondocs/api-context"
+        }
+    ],
+    "homepage": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/s/nwp/item/21559",
+            "type": "Text",
+            "label": {
+                "none": [
+                    "Resource in site: Newton Project"
+                ]
+            },
+            "format": "text/html",
+            "language": [
+                "none"
+            ]
+        }
+    ]
+}

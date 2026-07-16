@@ -1,0 +1,363 @@
+[14-Aug-2025 23:17:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/Internal/Hydration/AbstractHydrator.php on line 596
+[14-Aug-2025 23:18:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php on line 114
+[14-Aug-2025 23:18:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php on line 114
+[14-Aug-2025 23:18:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/UnitOfWork.php on line 2812
+[14-Aug-2025 23:19:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/UnitOfWork.php on line 2812
+[14-Aug-2025 23:21:23 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php on line 114
+[14-Aug-2025 23:23:14 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php on line 114
+[14-Aug-2025 23:53:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/Internal/Hydration/AbstractHydrator.php on line 462
+[14-Aug-2025 23:55:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/UnitOfWork.php on line 2910
+[14-Aug-2025 23:55:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/UnitOfWork.php on line 2910
+[15-Aug-2025 00:01:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/UnitOfWork.php on line 2910
+[15-Aug-2025 00:29:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/Internal/Hydration/ObjectHydrator.php on line 253
+[15-Aug-2025 15:11:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/alchemy/web/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/Internal/Hydration/AbstractHydrator.php on line 596
+[16-Aug-2025 15:31:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/UnitOfWork.php on line 2910
+[28-Sep-2025 18:15:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/Internal/Hydration/AbstractHydrator.php on line 535
+[28-Sep-2025 18:16:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/Internal/Hydration/AbstractHydrator.php on line 596
+[28-Sep-2025 18:16:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/UnitOfWork.php on line 2812
+[28-Sep-2025 18:17:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/chymistr/public_html/newtondocs/vendor/doctrine/orm/lib/Doctrine/ORM/Internal/Hydration/AbstractHydrator.php on line 596
+[28-Sep-2025 18:38:07 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:38:07 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:38:09 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:38:09 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:40:22 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:41:25 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:41:25 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:45:03 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:46:25 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 18:46:25 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 19:59:34 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:07:40 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:07:40 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:13:02 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:13:39 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:13:39 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:14:15 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:14:47 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 20:14:47 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 22:08:45 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 22:08:45 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 22:09:46 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 22:09:46 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 22:11:00 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[28-Sep-2025 22:11:00 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[29-Sep-2025 15:17:56 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[29-Sep-2025 15:20:12 UTC] Omeka\Mvc\Exception\RuntimeException: POST request exceeded maximum size in /home/chymistr/public_html/newtondocs/application/src/Mvc/MvcListeners.php:373
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Omeka\Mvc\MvcListeners->checkExcessivePost(Object(Laminas\Mvc\MvcEvent))
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(179): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\Mvc\MvcEvent), Object(Closure))
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-mvc/src/Application.php(304): Laminas\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Laminas\Mvc\MvcEvent))
+#3 /home/chymistr/public_html/newtondocs/index.php(21): Laminas\Mvc\Application->run()
+#4 {main}
+[29-Sep-2025 15:24:11 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "‘" in /home/chymistr/public_html/newtondocs/config/local.config.php:12
+Stack trace:
+#0 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-config/src/Factory.php(125): include()
+#1 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-modulemanager/src/Listener/ConfigListener.php(340): Laminas\Config\Factory::fromFile('/home/chymistr/...')
+#2 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-modulemanager/src/Listener/ConfigListener.php(121): Laminas\ModuleManager\Listener\ConfigListener->addConfigByPath('/home/chymistr/...', 'glob_path')
+#3 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Laminas\ModuleManager\Listener\ConfigListener->onMergeConfig(Object(Laminas\ModuleManager\ModuleEvent))
+#4 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(171): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\ModuleManager\ModuleEvent))
+#5 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-modulemanager/src/Listener/ConfigListener.php(146): Laminas\EventManager\EventManager->triggerEvent(Object(Laminas\ModuleManager\ModuleEvent))
+#6 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(319): Laminas\ModuleManager\Listener\ConfigListener->onLoadModules(Object(Laminas\ModuleManager\ModuleEvent))
+#7 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-eventmanager/src/EventManager.php(171): Laminas\EventManager\EventManager->triggerListeners(Object(Laminas\ModuleManager\ModuleEvent))
+#8 /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-modulemanager/src/ModuleManager.php(100): Laminas\EventManager\EventManager->triggerEvent(Object(Laminas\ModuleManager\ModuleEvent))
+#9 /home/chymistr/public_html/newtondocs/application/src/Mvc/Application.php(34): Laminas\ModuleManager\ModuleManager->loadModules()
+#10 /home/chymistr/public_html/newtondocs/index.php(19): Omeka\Mvc\Application::init(Array)
+#11 {main}
+  thrown in /home/chymistr/public_html/newtondocs/config/local.config.php on line 12
+[29-Sep-2025 15:26:15 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21862.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:15 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21863.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21864.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21865.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21866.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21867.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21868.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21870.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21869.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21871.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21872.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21873.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21874.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:26:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21875.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 15:27:38 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21862.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 17:30:14 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21862.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 17:30:38 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21862.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 17:31:25 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21863.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 17:31:57 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21864.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:15:25 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21865.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:15:54 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21866.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:17:06 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21867.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:17:31 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21868.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:17:54 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21869.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:18:25 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21870.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:18:53 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21871.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:19:16 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21872.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:19:36 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21873.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:20:01 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21874.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 18:20:25 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21875.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 21:48:22 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21170.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 21:49:42 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21170.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 21:55:02 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21170.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[29-Sep-2025 21:56:28 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21169.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[30-Sep-2025 18:04:35 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21171.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[30-Sep-2025 18:05:33 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21172.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[30-Sep-2025 18:07:10 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21171.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[30-Sep-2025 18:07:52 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21172.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21909.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21910.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21911.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21912.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21913.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21914.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21915.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21916.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21917.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21918.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21919.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21920.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21921.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:23 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21922.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21923.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21924.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21925.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21926.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21927.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21928.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21929.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21930.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21932.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21931.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21933.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21934.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21935.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:05:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21936.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21937.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21939.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21938.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21940.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21942.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21941.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21943.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21944.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21945.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21946.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21947.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21948.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21949.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21950.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21951.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21953.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21952.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21955.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21954.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21956.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21957.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21958.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21959.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21960.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21962.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21961.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21963.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:10:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21964.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:17:19 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21938.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:17:57 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21939.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[06-Oct-2025 18:19:14 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21938.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:13:29 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21941.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:15:52 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21940.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:17:46 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21939.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:28:02 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21942.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:28:34 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21943.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:29:04 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21944.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:30:12 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21942.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:33:09 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21942.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 19:37:27 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21953.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:09:19 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21938.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:11:48 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21939.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:12:53 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21940.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:13:33 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21941.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:14:04 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21942.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:14:31 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21943.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:15:04 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21944.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:15:39 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21945.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:16:14 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21172.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:17:17 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21947.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:17:41 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21948.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:18:14 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21949.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:18:50 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21950.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:19:18 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21951.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:19:45 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21952.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:20:14 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21953.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:20:40 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21954.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:21:11 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21955.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:21:45 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21956.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:22:21 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21957.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:22:52 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21958.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:23:19 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21959.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:23:53 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21960.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:24:24 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21961.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:24:51 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21962.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:25:20 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21963.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:25:57 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21964.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[07-Oct-2025 20:31:53 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21949.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[20-Nov-2025 16:00:42 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21171.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[20-Nov-2025 16:01:25 UTC] PHP Warning:  file_put_contents(/home/chymistr/public_html/newtondocs/files/iiif/2/21172.manifest.json): Failed to open stream: No such file or directory in /home/chymistr/public_html/newtondocs/modules/IiifServer/src/Job/CacheManifests.php on line 106
+[08-Dec-2025 18:20:13 UTC] PHP Deprecated:  Creation of dynamic property Laminas\Http\PhpEnvironment\Response::$headersSent is deprecated in /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-http/src/PhpEnvironment/Response.php on line 113
+[10-Dec-2025 19:06:44 UTC] PHP Deprecated:  Creation of dynamic property Laminas\Http\PhpEnvironment\Response::$headersSent is deprecated in /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-http/src/PhpEnvironment/Response.php on line 113
+[12-Dec-2025 17:59:44 UTC] PHP Deprecated:  Creation of dynamic property Laminas\Http\PhpEnvironment\Response::$headersSent is deprecated in /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-http/src/PhpEnvironment/Response.php on line 113
+[24-Dec-2025 04:24:07 UTC] PHP Deprecated:  Creation of dynamic property Laminas\Http\PhpEnvironment\Response::$headersSent is deprecated in /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-http/src/PhpEnvironment/Response.php on line 113
+[25-Dec-2025 14:18:08 UTC] PHP Deprecated:  Creation of dynamic property Laminas\Http\PhpEnvironment\Response::$headersSent is deprecated in /home/chymistr/public_html/newtondocs/vendor/laminas/laminas-http/src/PhpEnvironment/Response.php on line 113

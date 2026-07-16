@@ -1,0 +1,226 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-12-09 15:30+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/Api/Representation/SearchIndexRepresentation.php:105
+msgid "[No adapter]"
+msgstr ""
+
+#: src/Form/Admin/SearchIndexConfigureForm.php:50
+msgid "Resources indexed"
+msgstr ""
+
+#: src/Form/Admin/SearchIndexForm.php:62
+msgid "Adapter"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:55
+msgid "Save queries"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:56
+msgid "Add ability to save your query and reload it later with result update"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:64
+msgid "Facet limit"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:65
+msgid "The maximum number of values fetched for each facet"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:74
+msgid "Facets"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:99
+#: src/Form/Admin/SearchPageConfigureForm.php:146
+#: src/Form/StandardConfigForm.php:62
+msgid "Enabled"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:107
+#: src/Form/Admin/SearchPageConfigureForm.php:154
+#: src/Form/StandardConfigForm.php:70
+msgid "Weight"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:121
+msgid "Sort fields"
+msgstr ""
+
+#: src/Form/Admin/SearchPageConfigureForm.php:202
+msgid "Form settings"
+msgstr ""
+
+#: src/Form/Admin/SearchPageForm.php:61
+msgid "Path"
+msgstr ""
+
+#: src/Form/Admin/SearchPageForm.php:72
+msgid "Index"
+msgstr ""
+
+#: src/Form/Admin/SearchPageForm.php:84
+msgid "Form"
+msgstr ""
+
+#: src/Form/StandardConfigForm.php:46
+msgid "Search fields"
+msgstr ""
+
+#: src/Form/StandardConfigForm.php:86
+msgid "Resource class field"
+msgstr ""
+
+#: src/Form/StandardConfigForm.php:96
+msgid "Item sets field"
+msgstr ""
+
+#: src/Form/StandardForm.php:48
+msgid "Search everywhere"
+msgstr ""
+
+#: view/search/admin/index/browse.phtml:33
+msgid "Search configuration"
+msgstr ""
+
+#: view/search/admin/index/browse.phtml:70
+msgid "Rebuild index"
+msgstr ""
+
+#: view/search/admin/index/browse.phtml:90
+msgid "No search indexes created yet."
+msgstr ""
+
+#: view/search/admin/index/browse.phtml:152
+msgid "No search pages created yet."
+msgstr ""
+
+#: view/search/admin/search-index/add.phtml:32
+msgid "Add search index"
+msgstr ""
+
+#: view/search/admin/search-index/configure.phtml:32
+msgid "Configure search index"
+msgstr ""
+
+#: view/search/admin/search-index/configure.phtml:36
+#: view/search/admin/search-page/configure.phtml:43
+msgid "Save configuration"
+msgstr ""
+
+#: view/search/admin/search-index/rebuild.phtml:30
+msgid "Index rebuild"
+msgstr ""
+
+#: view/search/admin/search-index/rebuild.phtml:42
+msgid "Start index rebuild"
+msgstr ""
+
+#: view/search/admin/search-page/add.phtml:32
+msgid "Add search page"
+msgstr ""
+
+#: view/search/admin/search-page/configure.phtml:39
+msgid "Configure search page"
+msgstr ""
+
+#: view/search/admin/search-page/edit.phtml:32
+msgid "Edit search page"
+msgstr ""
+
+#: view/search/facets.phtml:32 view/search/form/standard.phtml:29
+msgid "Filters"
+msgstr ""
+
+#: view/search/form/standard-match-group.phtml:3
+msgid "Match all of the following criteria:"
+msgstr ""
+
+#: view/search/form/standard-match-group.phtml:4
+msgid "Match any of the following criteria:"
+msgstr ""
+
+#: view/search/form/standard-match-group.phtml:53
+msgid "Add filter"
+msgstr ""
+
+#: view/search/form/standard-match-group.phtml:54
+msgid "Add group"
+msgstr ""
+
+#: view/search/index/search.phtml:53
+msgid "Save this query"
+msgstr ""
+
+#: view/search/index/search.phtml:63
+msgid "Edit search"
+msgstr ""
+
+#: view/search/index/search.phtml:102
+msgid "Your query returned no results"
+msgstr ""
+
+#: view/search/saved-queries.phtml:41
+msgid "Actions"
+msgstr ""
+
+#: view/search/saved-queries.phtml:62
+msgid "Reload"
+msgstr ""
+
+#: view/search/saved-queries.phtml:67
+msgid "Delete this saved query"
+msgstr ""
+
+#: view/search/saved-queries.phtml:76
+msgid "None saved queries yet"
+msgstr ""
+
+#: src/Form/Admin/SearchIndexRebuildForm.php:44
+msgid "Clear index"
+msgstr ""
+
+#: src/Form/Admin/SearchIndexRebuildForm.php:45
+msgid "Empty the index before rebuilding it"
+msgstr ""
+
+#: src/Form/Admin/SearchIndexRebuildForm.php:56
+msgid "Batch size"
+msgstr ""
+
+#: src/Form/Admin/SearchIndexRebuildForm.php:57
+msgid ""
+"Index that much resources at once. Large batchs will be faster but will use "
+"more memory"
+msgstr ""
+
+#: src/Controller/Admin/SearchIndexController.php:130
+#, php-format
+msgid "Index rebuilding started in %sjob %s%s"
+msgstr ""
+
+#: src/Site/BlockLayout/SavedQueries.php:30
+msgid "Saved Queries"
+msgstr ""
+
+#: src/Site/BlockLayout/SavedQueries.php:51
+msgid "Label for this block"
+msgstr ""

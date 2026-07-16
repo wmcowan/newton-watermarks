@@ -1,0 +1,420 @@
+{
+	@context: "http://iiif.io/api/presentation/3/context.json",
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/manifest",
+	type: "Manifest",
+	behavior:  [
+	"individuals",
+	"no-auto-advance"
+	],
+	viewingDirection: "left-to-right",
+	label:  {
+	none:  [
+	"ALCH00002-00001"
+	]
+	},
+	summary:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940-DIV-IRR-940"
+	]
+	},
+	provider:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/",
+	type: "Agent",
+	label:  {
+	none:  [
+	"Watermark Images"
+	]
+	}
+	}
+	],
+	seeAlso:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/api/items/19750?pretty_print=1",
+	type: "Dataset",
+	label:  {
+	none:  [
+	"Item metadata"
+	]
+	},
+	format: "application/ld+json",
+	profile: "https://www.w3.org/TR/json-ld/"
+	}
+	],
+	metadata:  [
+	 {
+	label:  {
+	none:  [
+	"Title"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Description"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940-DIV-IRR-940",
+	"1 Hermetis Tab. Smarag."
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Identifier"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Is Part Of"
+	]
+	},
+	value:  {
+	none:  [
+	"Keynes MS 13"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Page Number"
+	]
+	},
+	value:  {
+	none:  [
+	"00001"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Page Sheet"
+	]
+	},
+	value:  {
+	none:  [
+	"sheet 1"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Folio Has Image"
+	]
+	},
+	value:  {
+	none:  [
+	"https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/manifest"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Watermark Code"
+	]
+	},
+	value:  {
+	none:  [
+	"DAG/IV"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Traced"
+	]
+	},
+	value:  {
+	none:  [
+	"new"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Type"
+	]
+	},
+	value:  {
+	none:  [
+	"DAG/IV"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Watermark Notes"
+	]
+	},
+	value:  {
+	none:  [
+	"Arms of the City of London (dagger at top left). Countermark — "I V"."
+	]
+	}
+	}
+	],
+	thumbnail:  [
+	 {
+	id: "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/e6f20f0a909ae3e5ccd7177b1c72253fa3fdba32.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250214%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250214T151056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=615c064c53c42c95629f0be07f949e54e36b7b262489df7d010acefe08e9147c",
+	type: "Image"
+	}
+	],
+	homepage:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/s/nwm/item/19750",
+	type: "Text",
+	label:  {
+	none:  [
+	"Item in site: Newton Watermarks"
+	]
+	},
+	format: "text/html"
+	},
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/s/nwp/item/19750",
+	type: "Text",
+	label:  {
+	none:  [
+	"Item in site: Newton Project"
+	]
+	},
+	format: "text/html"
+	}
+	],
+	items:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/canvas/19901",
+	type: "Canvas",
+	label:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940-DIV-IRR-940.jpg"
+	]
+	},
+	thumbnail:  [
+	 {
+	id: "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/e6f20f0a909ae3e5ccd7177b1c72253fa3fdba32.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250214%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250214T151056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=615c064c53c42c95629f0be07f949e54e36b7b262489df7d010acefe08e9147c",
+	type: "Image"
+	}
+	],
+	metadata:  [
+	 {
+	label:  {
+	none:  [
+	"Filename"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940-DIV-IRR-940.jpg",
+	"ALCH00002-00001-R-IRT-940-DIV-IRR-940.jpg"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Image Description"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940-DIV-IRR-940"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Image Identifier"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940-DIV-IRR-940"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Title"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001"
+	]
+	}
+	}
+	],
+	items:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/annotation-page/19901",
+	type: "AnnotationPage",
+	items:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/annotation/19901",
+	type: "Annotation",
+	motivation: "painting",
+	body:  {
+	id: "https://newtonwatermarks.s3.us-east-2.amazonaws.com/original/e6f20f0a909ae3e5ccd7177b1c72253fa3fdba32.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250214%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250214T151056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=c895c2a57d07ebce6f2b6d1652c914c61b615c6ed9baf0ee99348e4b62059943",
+	type: "Image",
+	format: "image/jpeg"
+	},
+	target: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/canvas/19901"
+	}
+	]
+	}
+	],
+	width: 8176,
+	height: 6132
+	},
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/canvas/19902",
+	type: "Canvas",
+	label:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940.jpg"
+	]
+	},
+	thumbnail:  [
+	 {
+	id: "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/94c1103db4f340c6a9ceb9429fa8740bb75d1fb0.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250214%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250214T151056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=5cecf4cfee6d96a9b000820a1bc4744957baa80319d8532000d6449a6f8f6c77",
+	type: "Image"
+	}
+	],
+	metadata:  [
+	 {
+	label:  {
+	none:  [
+	"Filename"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940.jpg",
+	"ALCH00002-00001-R-IRT-940.jpg"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Image Description"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Image Identifier"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001-R-IRT-940"
+	]
+	}
+	},
+	 {
+	label:  {
+	none:  [
+	"Title"
+	]
+	},
+	value:  {
+	none:  [
+	"ALCH00002-00001"
+	]
+	}
+	}
+	],
+	items:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/annotation-page/19902",
+	type: "AnnotationPage",
+	items:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/annotation/19902",
+	type: "Annotation",
+	motivation: "painting",
+	body:  {
+	id: "https://newtonwatermarks.s3.us-east-2.amazonaws.com/original/94c1103db4f340c6a9ceb9429fa8740bb75d1fb0.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250214%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250214T151056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=4cdb485cc5f51cb4bcad8136121d80a136b16b3b3d73d42e89328165bca9cd83",
+	type: "Image",
+	format: "image/jpeg"
+	},
+	target: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/canvas/19902"
+	}
+	]
+	}
+	],
+	width: 8176,
+	height: 6132
+	},
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/canvas/21749",
+	type: "Canvas",
+	label:  {
+	none:  [
+	"VAD9193-3-117.jpg"
+	]
+	},
+	thumbnail:  [
+	 {
+	id: "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/c72c6a25ac897edfea7c3589a46443f048fc82d3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250214%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250214T151056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=9e4f3586145a2fffb80febd499f49f66ee83d2c565b15b17eeddabd80493e0d3",
+	type: "Image"
+	}
+	],
+	metadata: [ ],
+	items:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/annotation-page/21749",
+	type: "AnnotationPage",
+	items:  [
+	 {
+	id: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/annotation/21749",
+	type: "Annotation",
+	motivation: "painting",
+	body:  {
+	id: "https://newtonwatermarks.s3.us-east-2.amazonaws.com/original/c72c6a25ac897edfea7c3589a46443f048fc82d3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20250214%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20250214T151056Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=2039ed5957a27dabcd8051304f4b8840d63367587f1c1c27362ce1af5a327fb5",
+	type: "Image",
+	format: "image/jpeg"
+	},
+	target: "https://alchemy.sitehost.iu.edu/newtondocs/iiif-presentation/3/item/19750/canvas/21749"
+	}
+	]
+	}
+	],
+	width: 4647,
+	height: 3282
+	}
+	]
+}

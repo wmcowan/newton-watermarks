@@ -1,0 +1,313 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://chymistry.net/newtondocs/iiif/3/21940/manifest",
+    "type": "Manifest",
+    "label": {
+        "none": [
+            "ALCH00003-00004"
+        ]
+    },
+    "metadata": [
+        {
+            "label": {
+                "none": [
+                    "Title"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00003-00004"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Description"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00003-00004"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Identifier"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ALCH00003-00004"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Is Part Of"
+                ]
+            },
+            "value": {
+                "none": [
+                    "Keynes MS 14"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Page Number"
+                ]
+            },
+            "value": {
+                "none": [
+                    "00004"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Folio Has Image"
+                ]
+            },
+            "value": {
+                "none": [
+                    "https://chymistry.net/newtondocs/iiif-presentation/3/item/21940/manifest"
+                ]
+            }
+        }
+    ],
+    "requiredStatement": {
+        "label": {
+            "none": [
+                "Attribution"
+            ]
+        },
+        "value": {
+            "none": [
+                "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+            ]
+        }
+    },
+    "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+    "provider": [
+        {
+            "id": "https://chymistry.net/newtondocs/",
+            "type": "Agent",
+            "label": {
+                "none": [
+                    "Watermark Images"
+                ]
+            }
+        }
+    ],
+    "thumbnail": [
+        {
+            "id": "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/ba2a49772e3347efef9fd38f74a302199fefcf7c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20251007%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20251007T201253Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=49753b6648a9b4f83cfbd44926a615bb68e91fa59e4b5213c38b8a31b251dfe2",
+            "type": "Image",
+            "format": "image/jpeg",
+            "width": 156,
+            "height": 200
+        }
+    ],
+    "viewingDirection": "left-to-right",
+    "seeAlso": [
+        {
+            "id": "https://chymistry.net/newtondocs/api/items/21940",
+            "type": "Dataset",
+            "label": {
+                "none": [
+                    "Api rest json-ld"
+                ]
+            },
+            "format": "application/ld+json",
+            "profile": "https://chymistry.net/newtondocs/api-context"
+        }
+    ],
+    "homepage": [
+        {
+            "id": "https://chymistry.net/newtondocs/s/nwp/item/21940",
+            "type": "Text",
+            "label": {
+                "none": [
+                    "Resource in site: Newton Project"
+                ]
+            },
+            "format": "text/html",
+            "language": [
+                "none"
+            ]
+        }
+    ],
+    "items": [
+        {
+            "@context": "http://iiif.io/api/presentation/3/context.json",
+            "id": "https://chymistry.net/newtondocs/iiif/3/21940/canvas/p1",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "ALCH00003-00004.jpg"
+                ]
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "none": [
+                            "Filename"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00003-00004.jpg"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Filename"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00003-00004.jpg"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Identifier"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00003-00004"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Title"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00003-00004"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Description"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "ALCH00003-00004"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Is Part Of"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "Keynes MS 14"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Folio Has Image"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "https://chymistry.net/newtondocs/iiif-presentation/3/item/21172/manifest"
+                        ]
+                    }
+                },
+                {
+                    "label": {
+                        "none": [
+                            "Page Number"
+                        ]
+                    },
+                    "value": {
+                        "none": [
+                            "00004"
+                        ]
+                    }
+                }
+            ],
+            "requiredStatement": {
+                "label": {
+                    "none": [
+                        "Attribution"
+                    ]
+                },
+                "value": {
+                    "none": [
+                        "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+                    ]
+                }
+            },
+            "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+            "thumbnail": [
+                {
+                    "id": "https://newtonwatermarks.s3.us-east-2.amazonaws.com/medium/ba2a49772e3347efef9fd38f74a302199fefcf7c.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA6GBMG3IXQPPP73U2%2F20251007%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20251007T201253Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=49753b6648a9b4f83cfbd44926a615bb68e91fa59e4b5213c38b8a31b251dfe2",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "width": 156,
+                    "height": 200
+                }
+            ],
+            "height": 6344,
+            "width": 4952,
+            "items": [
+                {
+                    "id": "https://chymistry.net/newtondocs/iiif/3/21940/annotation-page/21968",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://chymistry.net/newtondocs/iiif/3/21940/annotation/21968",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://chymistry.net/newtondocs/iiif/3/21968/full/624,800/0/default.jpg",
+                                "type": "Image",
+                                "format": "image/jpeg",
+                                "service": [
+                                    {
+                                        "id": "https://chymistry.net/newtondocs/iiif/3/21968",
+                                        "type": "ImageService3",
+                                        "profile": "level2"
+                                    }
+                                ],
+                                "height": 6344,
+                                "width": 4952
+                            },
+                            "target": "https://chymistry.net/newtondocs/iiif/3/21940/canvas/p1",
+                            "label": {
+                                "none": [
+                                    "ALCH00003-00004.jpg"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

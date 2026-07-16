@@ -1,0 +1,1 @@
+- Add missing use statement in AzureFactory (#49)

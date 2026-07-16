@@ -1,0 +1,21 @@
+;;;;;;
+;Sitehost Database
+;;;;;;
+;user     = "alchemy_omekalchemy"
+;password = "Is@@cNewt0n9"
+;dbname   = "alchemy_c_omeka"
+;host     = "mysql.uits.iu.edu"
+;port     = 
+;unix_socket = 
+;log_path = 
+
+;;;;;;;
+;RDC Database
+;;;;;;;
+user     = "alchemy_wgcowan"
+password = "deJah[13]Thoris"
+dbname   = "alchemy_wgcowan"
+host     = "sasrdsmp01.uits.iu.edu"
+port     = 3306
+;unix_socket = 
+;log_path = 

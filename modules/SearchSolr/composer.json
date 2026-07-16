@@ -1,0 +1,23 @@
+{
+    "config": {
+        "platform": {
+            "php": "7.4"
+        }
+    },
+    "require-dev": {
+        "biblibre/omeka-s-test-helper": "dev-master"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SearchSolrTest\\": "test/SearchSolrTest/"
+        }
+    },
+    "require": {
+        "php" : "^7.3",
+        "solarium/solarium": "^6.2",
+        "symfony/event-dispatcher": "^4.4"
+    },
+    "replace": {
+        "symfony/polyfill-php80": "*"
+    }
+}

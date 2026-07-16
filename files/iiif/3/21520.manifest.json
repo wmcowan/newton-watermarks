@@ -1,0 +1,125 @@
+{
+    "@context": "http://iiif.io/api/presentation/3/context.json",
+    "id": "https://alchemy.sitehost.iu.edu/newtondocs/iiif/3/21520/manifest",
+    "type": "Manifest",
+    "label": {
+        "none": [
+            "[Untitled]"
+        ]
+    },
+    "metadata": [
+        {
+            "label": {
+                "none": [
+                    "Identifier"
+                ]
+            },
+            "value": {
+                "none": [
+                    "3-221"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Title"
+                ]
+            },
+            "value": {
+                "none": [
+                    "VAD9193-3-221"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Description"
+                ]
+            },
+            "value": {
+                "none": [
+                    "VAD9193-3-221.jpg"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Code"
+                ]
+            },
+            "value": {
+                "none": [
+                    "ELF] left and [dutch lion] right {#3-199}"
+                ]
+            }
+        },
+        {
+            "label": {
+                "none": [
+                    "Watermark Notes"
+                ]
+            },
+            "value": {
+                "none": [
+                    "Filled in chains on CM from 3970 399/400<br />\n&amp; dashed E e { by L<br />\nB [circled]<br />\n[boxed off in upper corner, very faint:] 400, 418<br />\n3963, 31/2<br />\n(DTW dates to 1693)<br />\nFits 3963 29/30 (off a bit), [[Struck out: 163/4,]] 159/60<br />\n165/6   167/8 [check mark]<br />\n125/6<br />\n[[Struck out: Not 3970 424, 411]]<br />\nFits 3970 [*][[Struck out: 417/18,]] 399/400 [check mark]<br />\n419/22, 413/4 [check mark]<br />\n[arrow to * from here][[Struck out: prty good - but CM somewhat off ]]<br />\n3970 578/8 def LF &amp; neither A or B fit<br />\nSeems to Fit 3965, 50/51 [[Struck out: 55/56 ]] &#039;LF&#039;<br />\n[[Struck out: May Fit w/a damaged[??] CM ]] [**]<br />\nExcept for &#039;LF&#039; CM seem to Fit 3964, 15/16 [arrow from here to **] NO<br />\n[measure between rightmost two chains with arrows:] 22-22 1/2"
+                ]
+            }
+        }
+    ],
+    "requiredStatement": {
+        "label": {
+            "none": [
+                "Attribution"
+            ]
+        },
+        "value": {
+            "none": [
+                "Provided by The Chymistry of Isaac Newton Project, Indiana University"
+            ]
+        }
+    },
+    "rights": "https://rightsstatements.org/vocab/CNE/1.0/",
+    "provider": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/",
+            "type": "Agent",
+            "label": {
+                "none": [
+                    "Watermark Images"
+                ]
+            }
+        }
+    ],
+    "viewingDirection": "left-to-right",
+    "seeAlso": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/api/items/21520",
+            "type": "Dataset",
+            "label": {
+                "none": [
+                    "Api rest json-ld"
+                ]
+            },
+            "format": "application/ld+json",
+            "profile": "https://alchemy.sitehost.iu.edu/newtondocs/api-context"
+        }
+    ],
+    "homepage": [
+        {
+            "id": "https://alchemy.sitehost.iu.edu/newtondocs/s/nwp/item/21520",
+            "type": "Text",
+            "label": {
+                "none": [
+                    "Resource in site: Newton Project"
+                ]
+            },
+            "format": "text/html",
+            "language": [
+                "none"
+            ]
+        }
+    ]
+}

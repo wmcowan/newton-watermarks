@@ -1,0 +1,114 @@
+{
+    "name": "daniel-km/omeka-s-module-mirador",
+    "type": "library",
+    "description": "Module for Omeka S that integrates Mirador, an advanced viewer, in order to display one or multiple images, audio, and video, local or remote, via the IIIF standard.",
+    "license": "CECILL-2.1",
+    "authors": [
+        {
+            "name": "Daniel Berthereau",
+            "email": "Daniel.packagist@Berthereau.net"
+        }
+    ],
+    "homepage": "https://gitlab.com/Daniel-KM/Omeka-S-module-Mirador",
+    "support": {
+        "issues": "https://gitlab.com/Daniel-KM/Omeka-S-module-Mirador/-/issues",
+        "forum": "https://forum.omeka.org/"
+    },
+    "keywords": [
+        "Omeka S",
+        "module",
+        "viewer",
+        "iiif",
+        "digital library"
+    ],
+    "require": {
+        "mirador/mirador": "3.3.0",
+        "mirador/mirador-2": "2.7.0",
+        "mirador/mirador-2-plugins": "0.0.1",
+        "oomphinc/composer-installers-extender": "^2.0"
+    },
+    "require-dev": {
+        "projectmirador/mirador-integration": "0.0.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mirador\\": "src/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "package",
+            "package": {
+                "name": "mirador/mirador-2",
+                "type": "omeka-addon-asset",
+                "version": "2.7.0",
+                "dist": {
+                    "url": "https://github.com/ProjectMirador/mirador/releases/download/v2.7.0/build.zip",
+                    "type": "zip"
+                }
+            }
+        },
+        {
+            "type": "package",
+            "package": {
+                "name": "mirador/mirador-2-plugins",
+                "type": "omeka-addon-asset",
+                "version": "0.0.1",
+                "dist": {
+                    "url": "https://github.com/Daniel-KM/Omeka-S-module-Mirador/releases/download/3.4.9/mirador-2-plugins.zip",
+                    "type": "zip"
+                }
+            }
+        },
+        {
+            "type": "package",
+            "package": {
+                "name": "mirador/mirador",
+                "type": "omeka-addon-asset",
+                "version": "3.3.0",
+                "dist": {
+                    "url": "https://github.com/Daniel-KM/Omeka-S-module-Mirador/releases/download/3.4.9/mirador-3.3.0.tar.gz",
+                    "type": "tar"
+                }
+            }
+        },
+        {
+            "type": "package",
+            "package": {
+                "name": "projectmirador/mirador-integration",
+                "version": "0.0.2",
+                "dist": {
+                    "url": "https://gitlab.com/Daniel-KM/Mirador-integration-Omeka/-/archive/master/Mirador-integration-Omeka-master.zip",
+                    "type": "zip"
+                }
+            }
+        }
+    ],
+    "extra": {
+        "installer-types": ["omeka-addon-asset"],
+        "installer-paths": {
+            "asset/vendor/{$name}/": ["type:omeka-addon-asset"]
+        }
+    },
+    "scripts": {
+        "pre-install-cmd": "@pre-build",
+        "pre-update-cmd": "@pre-build",
+        "pre-build": [
+            "@php -r 'exec(sprintf(\"rm -rf %s\", escapeshellarg(__DIR__ . \"/asset/vendor/mirador-2\")));'"
+        ],
+        "post-install-cmd": "@post-build",
+        "post-update-cmd": "@post-build",
+        "post-build": [
+            "# Move Mirador 2 to asset/vendor/mirador-2.",
+            "@php -r '@rename(__DIR__ . \"/asset/vendor/mirador-2/mirador\", __DIR__ . \"/asset/vendor/mirador-2b\");'",
+            "@php -r 'exec(sprintf(\"rm -rf %s\", escapeshellarg(__DIR__ . \"/asset/vendor/mirador-2\")));'",
+            "@php -r '@rename(__DIR__ . \"/asset/vendor/mirador-2b\", __DIR__ . \"/asset/vendor/mirador-2\");'"
+        ]
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "oomphinc/composer-installers-extender": true
+        }
+    }
+}
